@@ -1,123 +1,101 @@
+
+<h1 align="center">Khenyshi Hinlog</h1>
+
 <p align="center">
-  <img src="branding/banner.png" alt="Banner" width="100%"/>
+  Computer Science Student | Full-Stack Developer
 </p>
 
-<h1 align="center">👋 Hi, I'm Khen!</h1>
-
 <p align="center">
-  <em>2nd-Year Computer Science Student | Aspiring Full-Stack Developer</em>
+  Software Engineering • Cloud Infrastructure • Cybersecurity
 </p>
 
 <p align="center">
   <a href="mailto:hinlogkhenyshi@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
 
----
+## About Me
 
-## 💫 About Me
-- Currently building projects with **React**, **Next.js**, and **React Native**
-- Learning cloud technologies with **AWS**
-- Open to collaborating on innovative projects
-- Reach me at: **hinlogkhenyshi@gmail.com**
+I am a third-year Computer Science student at Ateneo de Davao University with hands-on experience in full-stack development, database design, and application deployment.
 
----
+I enjoy building practical software solutions, designing backend systems, and exploring the infrastructure that powers modern applications. My interests extend to cloud computing, system administration, networking, and cybersecurity.
 
-## 🛠️ Tech Stack
+- Full-Stack Developer at SAMAHAN Systems Development
+- BDO Foundation Scholarship Recipient
+- Currently exploring cloud infrastructure and cybersecurity
+- Open to internships, professional opportunities, and technical collaborations
 
-<p align="center">
-  <strong>Languages</strong>
-</p>
+## Technical Skills
 
-<p align="center">
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="50" height="50"/>
-  </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="50" height="50"/>
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="50" height="50"/>
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="50" height="50"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="50" height="50"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="50" height="50"/>
-  </a>
-</p>
+### Programming Languages
 
-<p align="center">
-  <strong>Frontend Development</strong>
-</p>
+[![Languages](https://skillicons.dev/icons?i=ts,js,python,java,c,cpp,swift)](https://skillicons.dev)
 
-<p align="center">
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="50" height="50"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="50" height="50"/>
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="50" height="50"/>
-  </a>
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="50" height="50"/>
-  </a>
-  <a href="https://vuejs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="50" height="50"/>
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="50" height="50"/>
-  </a>
-</p>
+### Frontend & Mobile Development
 
-<p align="center">
-  <strong>Backend & Database</strong>
-</p>
+[![Frontend](https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,html,css)](https://skillicons.dev)
 
-<p align="center">
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="50" height="50"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="50" height="50"/>
-  </a>
-  <a href="https://www.oracle.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="50" height="50"/>
-  </a>
-  <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="50" height="50"/>
-  </a>
-</p>
+- React Native
+- Native iOS Development with Swift
 
-<p align="center">
-  <strong>Tools & Technologies</strong>
-</p>
+### Backend & Databases
 
-<p align="center">
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="50" height="50"/>
-  </a>
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="50" height="50"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="50" height="50"/>
-  </a>
-  <a href="https://reactnative.dev/" target="_blank" rel="noreferrer">
-    <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="50" height="50"/>
-  </a>
-</p>
+[![Backend](https://skillicons.dev/icons?i=nodejs,nestjs,prisma,postgres,mysql,sqlite,supabase)](https://skillicons.dev)
 
----
+- REST API Development
+- Authentication and Authorization
+- Relational Database Design
+- Multi-Tenant Architecture
 
----
+### Cloud, Infrastructure & Development Tools
 
-<p align="center">
-  <sub>Made with by Khenyshi</sub>
-</p>
+[![Infrastructure](https://skillicons.dev/icons?i=docker,linux,ubuntu,aws,git,github,vercel,bash,postman)](https://skillicons.dev)
+
+- Server Administration
+- Virtualization with Proxmox
+- Containerization with Docker
+- Networking and Tailscale
+- Application Deployment
+
+## Selected Projects
+
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| **Kapwesto** | Multi-tenant SaaS platform for concept store operations, inventory, merchant management, and settlements. | Next.js, NestJS, PostgreSQL, Prisma |
+| **Munimuni Resort** | Resort management system for reservations, front desk operations, payments, and equipment rentals. | Next.js, NestJS, PostgreSQL |
+| **AdDU QPI Calculator** | Academic performance calculator with curriculum tracking, grade prediction, and target QPI simulation. | Next.js, TypeScript, Zustand |
+| **Sulat** | Native iOS journaling application focused on personal reflection, mood tracking, and journaling insights. | Swift, iOS |
+| **Personal Homelab** | Self-hosted infrastructure for file management, photo storage, virtualization, and cybersecurity experimentation. | Ubuntu, Proxmox, Docker, Tailscale |
+
+## Education
+
+**Ateneo de Davao University**  
+Bachelor of Science in Computer Science  
+2024 – 2028 (Expected)
+
+## Professional Development
+
+- Google Cybersecurity Professional Certificate — In Progress
+- Cloud Computing and Infrastructure
+- Linux System Administration
+- Network and Security Fundamentals
+
+## Areas of Interest
+
+- Software Engineering
+- Backend and Full-Stack Development
+- Cloud Computing and Infrastructure
+- DevOps and Automation
+- Cybersecurity
+
+## Contact
+
+I am open to internship opportunities, software development roles, and collaborations involving technology and practical problem-solving.
+
+- Email: [hinlogkhenyshi@gmail.com](mailto:hinlogkhenyshi@gmail.com)
+- LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
+- Location: Philippines
