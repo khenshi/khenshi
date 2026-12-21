@@ -10,6 +10,9 @@
 </p>
 
 <p align="center">
+  <a href="www.khenyshi.com">
+    <img src="https://img.shields.io/badge/Portfolio-333333?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
   <a href="mailto:hinlogkhenyshi@gmail.com">
     <img src="https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
   </a>
