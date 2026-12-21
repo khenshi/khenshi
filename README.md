@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="www.khenyshi.com">
+  <a href="www.khenyshi.com" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/Portfolio-333333?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
   <a href="mailto:hinlogkhenyshi@gmail.com">
     <img src="https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="www.linkedin.com/in/khenyshi-hinlog-27269539b">
+  <a href="www.linkedin.com/in/khenyshi-hinlog-27269539b" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
@@ -99,6 +99,7 @@ Bachelor of Science in Computer Science
 
 I am open to internship opportunities, software development roles, and collaborations involving technology and practical problem-solving.
 
+- Portfolio: [Visit my portfolio](https://www.khenyshi.com)
 - Email: [hinlogkhenyshi@gmail.com](mailto:hinlogkhenyshi@gmail.com)
-- LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/khenyshi-hinlog-27269539b)
 - Location: Philippines
